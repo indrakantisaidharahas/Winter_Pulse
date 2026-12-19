@@ -1,0 +1,26 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Resources:
+  Table:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: pk, AttributeType: S}]
+      KeySchema: [{AttributeName: pk, KeyType: HASH}]
+  Pulse:
+    Type: AWS::Serverless::Function
+    Properties:
+      Runtime: python3.12
+      Handler: lambda_function.handler
+      CodeUri: app/
+      Timeout: 120
+      MemorySize: 256
+      Environment: {Variables: {TABLE: !Ref Table}}
+      Policies: [{DynamoDBCrudPolicy: {TableName: !Ref Table}}]
+      FunctionUrlConfig: {AuthType: NONE}
+      Events:
+        Every3Hours:
+          Type: Schedule
+          Properties: {Schedule: "rate(3 hours)"}
+Outputs:
+  Url: {Value: !GetAtt PulseUrl.FunctionUrl}

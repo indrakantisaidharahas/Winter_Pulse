@@ -1,0 +1,305 @@
+date,location,type,severity,why
+2025-12-13,Agra,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-14,Agra,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-15,Agra,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-19,Agra,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-20,Agra,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-21,Agra,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-22,Agra,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-28,Agra,fog likelihood,0.8,10 foggy-looking night hours vs usual 2
+2025-12-29,Agra,fog likelihood,0.8,10 foggy-looking night hours vs usual 2
+2025-12-30,Agra,fog likelihood,0.7,10 foggy-looking night hours vs usual 3
+2026-01-07,Agra,fog likelihood,0.7,10 foggy-looking night hours vs usual 3
+2026-01-08,Agra,fog likelihood,0.7,10 foggy-looking night hours vs usual 3
+2026-01-27,Agra,heavy rain,0.44,26 mm vs 95th percentile 5 mm
+2026-01-28,Agra,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-01-30,Agra,fog likelihood,0.8,9 foggy-looking night hours vs usual 1
+2026-02-03,Agra,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-19,Amritsar,fog likelihood,0.9,10 foggy-looking night hours vs usual 1
+2025-12-20,Amritsar,fog likelihood,0.9,10 foggy-looking night hours vs usual 1
+2025-12-21,Amritsar,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2026-01-22,Amritsar,strong wind,0.44,gusty 26 km/h vs usual max 10
+2026-01-23,Amritsar,heavy rain,0.2,12 mm vs 95th percentile 6 mm
+2026-01-27,Amritsar,heavy rain,0.45,27 mm vs 95th percentile 10 mm
+2026-02-01,Amritsar,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-02-02,Amritsar,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-02-04,Amritsar,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-09,Bengaluru,cold drop,0.51,night low 15.1°C vs usual 18.1°C
+2025-12-12,Bengaluru,cold drop,0.53,night low 13.8°C vs usual 17.7°C
+2026-02-12,Bengaluru,cold drop,0.62,night low 13.1°C vs usual 16.3°C
+2025-12-31,Bhubaneswar,fog likelihood,0.55,9 foggy-looking night hours vs usual 4
+2026-01-01,Bhubaneswar,fog likelihood,0.6,10 foggy-looking night hours vs usual 4
+2026-01-02,Bhubaneswar,fog likelihood,0.45,8 foggy-looking night hours vs usual 4
+2025-11-25,Chandigarh,cold drop,0.51,night low 9.4°C vs usual 12.4°C
+2025-11-26,Chandigarh,cold drop,0.59,night low 8.9°C vs usual 12.4°C
+2025-12-02,Chandigarh,cold drop,0.67,night low 7.4°C vs usual 11.9°C
+2025-12-03,Chandigarh,cold drop,0.62,night low 7.2°C vs usual 11.8°C
+2025-12-18,Chandigarh,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-21,Chandigarh,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-01-19,Chandigarh,unusual warmth,0.51,high 23.1°C vs usual 17.1°C
+2026-01-23,Chandigarh,strong wind,0.74,gusty 44 km/h vs usual max 14
+2026-01-23,Chandigarh,heavy rain,0.66,40 mm vs 95th percentile 9 mm
+2026-01-27,Chandigarh,heavy rain,0.52,31 mm vs 95th percentile 17 mm
+2025-11-30,Chennai,heavy rain,1.0,73 mm vs 95th percentile 36 mm
+2025-12-01,Chennai,heavy rain,1.0,90 mm vs 95th percentile 36 mm
+2025-12-02,Chennai,heavy rain,1.0,142 mm vs 95th percentile 44 mm
+2025-12-03,Chennai,heavy rain,1.0,73 mm vs 95th percentile 44 mm
+2026-01-09,Chennai,strong wind,0.47,gusty 28 km/h vs usual max 17
+2026-01-11,Chennai,heavy rain,0.26,15 mm vs 95th percentile 8 mm
+2026-01-18,Chennai,cold drop,0.56,night low 19.2°C vs usual 22.5°C
+2026-01-24,Chennai,strong wind,0.42,gusty 25 km/h vs usual max 16
+2026-01-24,Chennai,heavy rain,0.44,26 mm vs 95th percentile 2 mm
+2026-01-25,Chennai,heavy rain,0.43,26 mm vs 95th percentile 2 mm
+2026-01-26,Chennai,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-02-15,Chennai,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-18,Dehradun,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-26,Dehradun,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-27,Dehradun,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-01-01,Dehradun,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-01-03,Dehradun,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-01-04,Dehradun,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-01-05,Dehradun,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-01-23,Dehradun,strong wind,0.49,gusty 29 km/h vs usual max 8
+2026-01-23,Dehradun,heavy rain,0.34,21 mm vs 95th percentile 7 mm
+2026-01-27,Dehradun,heavy rain,0.25,15 mm vs 95th percentile 8 mm
+2026-02-14,Dehradun,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-21,Delhi,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-22,Delhi,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-01-07,Delhi,fog likelihood,0.65,9 foggy-looking night hours vs usual 2
+2026-01-09,Delhi,fog likelihood,0.5,8 foggy-looking night hours vs usual 3
+2026-01-17,Delhi,unusual warmth,0.52,high 22.7°C vs usual 18.1°C
+2026-01-19,Delhi,unusual warmth,0.66,high 25.2°C vs usual 18.3°C
+2026-01-20,Delhi,unusual warmth,0.54,high 24.4°C vs usual 18.4°C
+2026-01-23,Delhi,heavy rain,0.4,24 mm vs 95th percentile 4 mm
+2026-01-27,Delhi,heavy rain,0.21,12 mm vs 95th percentile 11 mm
+2026-01-28,Delhi,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2026-01-29,Delhi,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2026-01-31,Delhi,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-02-01,Delhi,heavy rain,0.22,13 mm vs 95th percentile 9 mm
+2026-02-02,Delhi,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-02-03,Delhi,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-01,Guwahati,fog likelihood,0.6,8 foggy-looking night hours vs usual 2
+2025-12-03,Guwahati,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2025-12-04,Guwahati,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2025-12-06,Guwahati,fog likelihood,0.5,8 foggy-looking night hours vs usual 3
+2025-12-07,Guwahati,fog likelihood,0.5,8 foggy-looking night hours vs usual 3
+2025-12-14,Guwahati,fog likelihood,0.6,8 foggy-looking night hours vs usual 2
+2025-12-17,Guwahati,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2025-12-19,Guwahati,fog likelihood,0.6,7 foggy-looking night hours vs usual 1
+2025-12-25,Guwahati,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2025-12-26,Guwahati,fog likelihood,0.8,9 foggy-looking night hours vs usual 1
+2026-01-01,Guwahati,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2026-01-02,Guwahati,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2026-01-06,Guwahati,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2025-12-21,Jaipur,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-22,Jaipur,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-01-01,Jaipur,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-01-27,Jaipur,heavy rain,0.31,18 mm vs 95th percentile 1 mm
+2025-11-27,Jammu,cold drop,0.64,night low 7.0°C vs usual 10.3°C
+2025-11-28,Jammu,cold drop,0.83,night low 6.0°C vs usual 10.3°C
+2025-11-29,Jammu,cold drop,0.66,night low 6.8°C vs usual 10.2°C
+2025-11-30,Jammu,cold drop,0.61,night low 6.4°C vs usual 10.0°C
+2025-12-25,Jammu,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-01-04,Jammu,fog likelihood,0.85,10 foggy-looking night hours vs usual 2
+2026-01-05,Jammu,fog likelihood,0.8,10 foggy-looking night hours vs usual 2
+2026-01-14,Jammu,fog likelihood,0.6,10 foggy-looking night hours vs usual 4
+2026-01-15,Jammu,fog likelihood,0.7,10 foggy-looking night hours vs usual 3
+2026-01-22,Jammu,strong wind,0.42,gusty 25 km/h vs usual max 9
+2026-01-23,Jammu,strong wind,0.53,gusty 32 km/h vs usual max 9
+2026-01-23,Jammu,heavy rain,0.73,44 mm vs 95th percentile 13 mm
+2025-12-20,Jodhpur,unusual warmth,0.51,high 30.5°C vs usual 25.1°C
+2026-01-01,Jodhpur,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-16,Kanpur,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-18,Kanpur,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-19,Kanpur,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-20,Kanpur,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-21,Kanpur,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-22,Kanpur,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-23,Kanpur,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-29,Kanpur,fog likelihood,0.75,10 foggy-looking night hours vs usual 2
+2025-12-30,Kanpur,fog likelihood,0.5,8 foggy-looking night hours vs usual 3
+2025-12-31,Kanpur,fog likelihood,0.6,9 foggy-looking night hours vs usual 3
+2026-01-07,Kanpur,fog likelihood,0.6,10 foggy-looking night hours vs usual 4
+2026-01-08,Kanpur,fog likelihood,0.5,9 foggy-looking night hours vs usual 4
+2026-01-28,Kanpur,heavy rain,0.43,26 mm vs 95th percentile 5 mm
+2026-01-31,Kanpur,fog likelihood,0.8,9 foggy-looking night hours vs usual 1
+2026-02-01,Kanpur,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2026-02-03,Kanpur,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-02-04,Kanpur,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-11-17,Kochi,fog likelihood,0.5,9 foggy-looking night hours vs usual 4
+2025-11-22,Kochi,fog likelihood,0.4,8 foggy-looking night hours vs usual 4
+2025-12-20,Kochi,cold drop,0.69,night low 20.3°C vs usual 23.8°C
+2025-12-21,Kochi,cold drop,0.6,night low 20.8°C vs usual 23.8°C
+2026-01-27,Leh,heavy rain,0.4,24 mm vs 95th percentile 7 mm
+2025-12-17,Lucknow,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-18,Lucknow,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-19,Lucknow,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-20,Lucknow,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-21,Lucknow,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-22,Lucknow,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-23,Lucknow,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-25,Lucknow,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-27,Lucknow,fog likelihood,0.75,8 foggy-looking night hours vs usual 0
+2025-12-28,Lucknow,fog likelihood,0.8,9 foggy-looking night hours vs usual 1
+2025-12-29,Lucknow,fog likelihood,0.6,8 foggy-looking night hours vs usual 2
+2025-12-30,Lucknow,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2025-12-31,Lucknow,fog likelihood,0.4,8 foggy-looking night hours vs usual 4
+2026-01-07,Lucknow,fog likelihood,0.5,10 foggy-looking night hours vs usual 5
+2026-01-08,Lucknow,fog likelihood,0.5,9 foggy-looking night hours vs usual 4
+2026-01-19,Lucknow,unusual warmth,0.65,high 26.9°C vs usual 19.2°C
+2026-01-28,Lucknow,heavy rain,0.18,11 mm vs 95th percentile 2 mm
+2026-01-29,Lucknow,fog likelihood,0.5,7 foggy-looking night hours vs usual 2
+2026-01-31,Lucknow,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2026-02-01,Lucknow,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2026-02-03,Lucknow,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-02-04,Lucknow,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-12,Ludhiana,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-18,Ludhiana,fog likelihood,0.8,10 foggy-looking night hours vs usual 2
+2025-12-19,Ludhiana,fog likelihood,0.8,10 foggy-looking night hours vs usual 2
+2025-12-20,Ludhiana,fog likelihood,0.55,8 foggy-looking night hours vs usual 2
+2025-12-21,Ludhiana,fog likelihood,0.6,9 foggy-looking night hours vs usual 3
+2025-12-22,Ludhiana,fog likelihood,0.7,10 foggy-looking night hours vs usual 3
+2025-12-28,Ludhiana,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2025-12-29,Ludhiana,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2025-12-30,Ludhiana,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2025-12-31,Ludhiana,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2026-01-01,Ludhiana,heavy rain,0.27,16 mm vs 95th percentile 11 mm
+2026-01-17,Ludhiana,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2026-01-22,Ludhiana,strong wind,0.45,gusty 27 km/h vs usual max 11
+2026-01-23,Ludhiana,strong wind,0.53,gusty 32 km/h vs usual max 11
+2026-01-23,Ludhiana,heavy rain,1.0,72 mm vs 95th percentile 7 mm
+2026-01-27,Ludhiana,heavy rain,0.21,12 mm vs 95th percentile 11 mm
+2026-01-28,Ludhiana,fog likelihood,0.6,8 foggy-looking night hours vs usual 2
+2026-01-31,Ludhiana,fog likelihood,0.8,10 foggy-looking night hours vs usual 2
+2026-02-01,Ludhiana,fog likelihood,0.8,9 foggy-looking night hours vs usual 1
+2026-02-02,Ludhiana,fog likelihood,0.9,10 foggy-looking night hours vs usual 1
+2026-02-03,Ludhiana,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2026-02-04,Ludhiana,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2026-02-15,Ludhiana,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2025-11-15,Manali,cold drop,0.52,night low -2.5°C vs usual 6.8°C
+2025-11-25,Manali,cold drop,0.55,night low -3.2°C vs usual 6.6°C
+2025-11-26,Manali,cold drop,0.59,night low -3.0°C vs usual 6.6°C
+2025-11-28,Manali,cold drop,0.54,night low -1.7°C vs usual 6.3°C
+2025-11-29,Manali,cold drop,0.52,night low -2.5°C vs usual 6.0°C
+2025-12-11,Manali,unusual warmth,0.57,high 18.8°C vs usual 11.8°C
+2025-12-12,Manali,unusual warmth,0.58,high 19.3°C vs usual 11.6°C
+2025-12-16,Manali,unusual warmth,0.56,high 19.6°C vs usual 11.3°C
+2025-12-17,Manali,unusual warmth,0.61,high 21.6°C vs usual 11.2°C
+2026-01-02,Manali,cold drop,0.52,night low -4.5°C vs usual 3.3°C
+2026-01-02,Manali,heavy rain,0.55,33 mm vs 95th percentile 30 mm
+2026-01-03,Manali,cold drop,0.61,night low -6.0°C vs usual 3.3°C
+2026-01-03,Manali,heavy rain,0.78,46 mm vs 95th percentile 30 mm
+2026-01-04,Manali,cold drop,0.56,night low -5.0°C vs usual 3.5°C
+2026-01-05,Manali,cold drop,0.73,night low -7.6°C vs usual 3.5°C
+2026-01-06,Manali,cold drop,0.68,night low -6.6°C vs usual 3.5°C
+2026-01-07,Manali,cold drop,1.0,night low -13.7°C vs usual 3.5°C
+2026-01-08,Manali,cold drop,1.0,night low -13.7°C vs usual 3.5°C
+2026-01-09,Manali,cold drop,0.98,night low -11.4°C vs usual 3.9°C
+2026-01-10,Manali,cold drop,0.9,night low -10.8°C vs usual 3.9°C
+2026-01-11,Manali,cold drop,0.8,night low -9.8°C vs usual 3.9°C
+2026-01-12,Manali,cold drop,0.52,night low -4.5°C vs usual 3.9°C
+2026-01-14,Manali,cold drop,0.51,night low -5.3°C vs usual 3.4°C
+2026-01-15,Manali,cold drop,0.57,night low -5.3°C vs usual 3.1°C
+2026-01-20,Manali,cold drop,0.53,night low -4.8°C vs usual 2.6°C
+2026-01-21,Manali,cold drop,0.72,night low -7.6°C vs usual 2.6°C
+2026-01-22,Manali,cold drop,0.9,night low -8.7°C vs usual 2.6°C
+2026-01-24,Manali,cold drop,0.71,night low -5.8°C vs usual 2.6°C
+2026-01-25,Manali,cold drop,0.77,night low -5.9°C vs usual 2.7°C
+2026-01-26,Manali,cold drop,0.76,night low -5.6°C vs usual 2.8°C
+2026-01-28,Manali,cold drop,0.6,night low -3.3°C vs usual 2.5°C
+2026-01-29,Manali,cold drop,0.66,night low -4.4°C vs usual 2.4°C
+2026-02-02,Manali,cold drop,0.69,night low -5.4°C vs usual 2.3°C
+2026-02-04,Manali,cold drop,0.62,night low -7.5°C vs usual 2.2°C
+2026-02-05,Manali,cold drop,0.76,night low -9.7°C vs usual 2.2°C
+2026-02-06,Manali,cold drop,0.56,night low -7.3°C vs usual 2.2°C
+2026-02-08,Manali,cold drop,0.66,night low -9.6°C vs usual 2.2°C
+2025-11-17,Ooty,fog likelihood,0.5,10 foggy-looking night hours vs usual 5
+2025-11-20,Ooty,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2025-12-01,Ooty,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2025-12-04,Ooty,fog likelihood,0.4,10 foggy-looking night hours vs usual 6
+2026-01-02,Ooty,fog likelihood,0.6,10 foggy-looking night hours vs usual 4
+2026-01-03,Ooty,fog likelihood,0.6,10 foggy-looking night hours vs usual 4
+2026-01-26,Ooty,fog likelihood,0.7,9 foggy-looking night hours vs usual 2
+2026-01-27,Ooty,fog likelihood,0.8,10 foggy-looking night hours vs usual 2
+2026-02-02,Ooty,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2026-02-03,Ooty,fog likelihood,0.7,8 foggy-looking night hours vs usual 1
+2025-12-17,Patna,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-19,Patna,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-21,Patna,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-22,Patna,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-24,Patna,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-25,Patna,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-28,Patna,fog likelihood,0.8,9 foggy-looking night hours vs usual 1
+2026-01-02,Patna,fog likelihood,0.6,9 foggy-looking night hours vs usual 3
+2026-01-03,Patna,fog likelihood,0.7,10 foggy-looking night hours vs usual 3
+2026-01-08,Patna,fog likelihood,0.55,10 foggy-looking night hours vs usual 4
+2026-01-31,Patna,fog likelihood,0.6,7 foggy-looking night hours vs usual 1
+2026-02-01,Patna,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-11-17,Ranchi,cold drop,0.56,night low 10.6°C vs usual 15.6°C
+2025-12-23,Ranchi,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-11-24,Shillong,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-01,Shillong,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-02,Shillong,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-24,Shillong,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-29,Shillong,fog likelihood,1.0,10 foggy-looking night hours vs usual 0
+2025-12-30,Shillong,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2025-12-31,Shillong,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-01-04,Shillong,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-01-05,Shillong,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-01-06,Shillong,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-01-19,Shillong,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-01-20,Shillong,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-01-31,Shillong,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2026-02-08,Shillong,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2026-02-15,Shillong,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-11-28,Shimla,cold drop,0.56,night low 0.1°C vs usual 3.4°C
+2026-01-04,Shimla,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2026-01-23,Shimla,heavy rain,0.82,49 mm vs 95th percentile 10 mm
+2026-01-24,Shimla,heavy rain,0.37,22 mm vs 95th percentile 12 mm
+2026-01-27,Shimla,heavy rain,0.54,32 mm vs 95th percentile 14 mm
+2026-02-01,Shimla,heavy rain,0.43,26 mm vs 95th percentile 15 mm
+2025-12-14,Srinagar,unusual warmth,0.67,high 13.9°C vs usual 5.5°C
+2025-12-15,Srinagar,unusual warmth,0.77,high 14.2°C vs usual 5.6°C
+2025-12-16,Srinagar,unusual warmth,0.79,high 14.5°C vs usual 5.7°C
+2025-12-17,Srinagar,unusual warmth,0.58,high 12.0°C vs usual 5.6°C
+2025-12-18,Srinagar,unusual warmth,0.83,high 13.5°C vs usual 5.5°C
+2025-12-19,Srinagar,unusual warmth,0.76,high 12.4°C vs usual 5.6°C
+2025-12-20,Srinagar,unusual warmth,0.66,high 12.4°C vs usual 5.8°C
+2025-12-21,Srinagar,heavy rain,0.44,27 mm vs 95th percentile 6 mm
+2025-12-22,Srinagar,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-23,Srinagar,unusual warmth,0.51,high 10.6°C vs usual 5.5°C
+2025-12-23,Srinagar,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-30,Srinagar,heavy rain,0.37,22 mm vs 95th percentile 18 mm
+2026-01-23,Srinagar,heavy rain,1.0,70 mm vs 95th percentile 16 mm
+2026-01-26,Srinagar,cold drop,0.51,night low -12.3°C vs usual -5.9°C
+2026-01-27,Srinagar,heavy rain,0.39,23 mm vs 95th percentile 20 mm
+2026-01-27,Srinagar,fog likelihood,0.9,9 foggy-looking night hours vs usual 0
+2026-02-03,Srinagar,heavy rain,0.46,27 mm vs 95th percentile 23 mm
+2026-02-05,Srinagar,cold drop,0.55,night low -12.8°C vs usual -5.4°C
+2026-02-11,Srinagar,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-11-19,Surat,cold drop,0.54,night low 16.5°C vs usual 20.9°C
+2026-01-17,Surat,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2026-01-18,Surat,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2026-01-23,Surat,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-02-01,Surat,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-13,Varanasi,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-14,Varanasi,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2025-12-18,Varanasi,fog likelihood,0.8,8 foggy-looking night hours vs usual 0
+2025-12-19,Varanasi,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-20,Varanasi,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-21,Varanasi,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-22,Varanasi,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-12-25,Varanasi,fog likelihood,0.75,8 foggy-looking night hours vs usual 0
+2026-01-08,Varanasi,fog likelihood,0.5,10 foggy-looking night hours vs usual 5
+2026-01-09,Varanasi,fog likelihood,0.5,10 foggy-looking night hours vs usual 5
+2026-01-31,Varanasi,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-02-03,Varanasi,fog likelihood,0.6,6 foggy-looking night hours vs usual 0
+2026-02-04,Varanasi,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2025-11-15,Visakhapatnam,cold drop,0.67,night low 19.5°C vs usual 23.0°C
+2025-11-16,Visakhapatnam,cold drop,0.71,night low 19.3°C vs usual 23.0°C
+2025-11-17,Visakhapatnam,cold drop,0.69,night low 19.4°C vs usual 23.0°C
+2025-11-18,Visakhapatnam,cold drop,0.64,night low 19.7°C vs usual 23.0°C
+2025-11-19,Visakhapatnam,cold drop,0.75,night low 19.1°C vs usual 23.0°C
+2025-11-28,Visakhapatnam,cold drop,0.61,night low 18.9°C vs usual 22.5°C
+2025-12-18,Visakhapatnam,fog likelihood,0.7,7 foggy-looking night hours vs usual 0
+2026-01-19,Visakhapatnam,fog likelihood,0.5,9 foggy-looking night hours vs usual 4
