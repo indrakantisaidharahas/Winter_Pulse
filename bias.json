@@ -1,0 +1,242 @@
+{
+ "Delhi": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Amritsar": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Chandigarh": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Ludhiana": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Jammu": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Srinagar": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Leh": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Manali": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Shimla": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Dehradun": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Lucknow": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Kanpur": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Agra": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Varanasi": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Patna": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Jaipur": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Jodhpur": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Udaipur": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Ahmedabad": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Surat": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Vadodara": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Mumbai": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Pune": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Nagpur": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Bhopal": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Indore": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Raipur": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Ranchi": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Kolkata": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Bhubaneswar": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Guwahati": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Shillong": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Gangtok": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Darjeeling": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Hyderabad": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Visakhapatnam": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Bengaluru": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Chennai": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Kochi": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ },
+ "Ooty": {
+  "tmin": 0.0,
+  "tmax": 0.0,
+  "tmin_sd": 0.0,
+  "days": 93
+ }
+}

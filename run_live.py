@@ -2,7 +2,7 @@
 import datetime, json, os, time, urllib.parse, urllib.request
 from agg_pure import daily_from_hourly
 from locations import LOCATIONS
-from quadtree import build
+from quadtree import build, build_tree, regional_events
 from score_live import flags, merge_spells
 
 VARS = "temperature_2m,relative_humidity_2m,dew_point_2m,wind_speed_10m,precipitation"
@@ -31,6 +31,13 @@ def fetch_forecast(locations, batch=10):
         time.sleep(1)
     return out
 
+def all_events(rows, points):
+    regions, left = regional_events(rows, build_tree(points))
+    local = merge_spells(left)
+    for e in local:
+        e.update({"scope": "place", "places": [e["location"]], "title": e["location"]})
+    return sorted(regions + local, key=lambda e: -e["severity"])
+
 def run(baselines, forecast):
     rows, worst = [], {}
     for name, lat, lon in LOCATIONS:
@@ -48,7 +55,7 @@ def run(baselines, forecast):
                "types": sorted({r["type"] for r in rows if r["location"] == n})} for n, la, lo in LOCATIONS]
     return {"generated": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5.5))).isoformat(timespec="minutes"),
             "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)",
-            "events": merge_spells(rows), "cells": build(points),
+            "events": all_events(rows, points), "cells": build(points),
             "places": {n: {"lat": la, "lon": lo} for n, la, lo in LOCATIONS}}
 
 if __name__ == "__main__":
