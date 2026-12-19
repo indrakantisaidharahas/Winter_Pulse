@@ -2,8 +2,6 @@
 
 WinterPulse flags **unusual** winter weather across 40 locations in India. Instead of just showing today's temperature, it compares each 5-day forecast with that place's own 5-year normal for the same time of year, and shows what is unusual, where, and how strongly.
 
-**Live map:** PASTE_LAMBDA_URL_HERE
-**Demo video:** PASTE_YOUTUBE_LINK_HERE
 
 ## What it does
 
