@@ -5,7 +5,7 @@ from locations import LOCATIONS
 from quadtree import build, build_tree, regional_events
 from score_live import flags, merge_spells
 
-VARS = "temperature_2m,relative_humidity_2m,dew_point_2m,wind_speed_10m,precipitation"
+VARS = "temperature_2m,relative_humidity_2m,dew_point_2m,wind_speed_10m,precipitation,visibility"
 
 def _get(params):
     url = "https://api.open-meteo.com/v1/forecast?" + urllib.parse.urlencode(
@@ -64,4 +64,4 @@ if __name__ == "__main__":
     json.dump(result, open("output/latest.json", "w"), ensure_ascii=False, indent=1)
     print(len(result["events"]), "events,", len(result["cells"]), "map cells")
     for e in result["events"][:10]:
-        print(f'{e["severity"]:.2f}  {e["location"]:14s} {e["type"]:15s} {e["start"]}..{e["end"]}  {e["why"]}')
+        print(f'{e["severity"]:.2f}  {e["title"][:42]:42s} {e["type"]:15s} {e["start"]}..{e["end"]}  {e["why"]}')

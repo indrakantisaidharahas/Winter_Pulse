@@ -47,7 +47,7 @@ def find_regions(node, flagged, min_places=2, min_frac=0.5):
         out += find_regions(child, flagged, min_places, min_frac)
     return out
 
-LABEL = {"fog likelihood": "Fog", "cold drop": "Cold drop", "heavy rain": "Heavy rain",
+LABEL = {"fog": "Fog", "cold drop": "Cold drop", "heavy rain": "Heavy rain",
          "strong wind": "Strong wind", "unusual warmth": "Unusual warmth"}
 
 def regional_events(rows, tree, min_places=2, min_frac=0.5):

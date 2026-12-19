@@ -11,9 +11,10 @@ def flags(b, o):
         out.append(("strong wind", min(1.0, o["wind_max"] / 60), f"gusty {o['wind_max']:.0f} km/h vs usual max {b['wind_med']:.0f}"))
     if o["rain"] >= max(b["rain_q"], 10):
         out.append(("heavy rain", min(1.0, o["rain"] / 60), f"{o['rain']:.0f} mm vs 95th percentile {b['rain_q']:.0f} mm"))
-    if o["fog_hours"] >= max(b["fog_q"], 6, b["fog_med"] + 4):
-        out.append(("fog likelihood", min(1.0, (o["fog_hours"] - b["fog_med"]) / 10),
-                    f"{o['fog_hours']:.0f} foggy-looking night hours vs usual {b['fog_med']:.0f}"))
+    if "vis_q" in b and o.get("vis_hours") is not None:
+        if o["vis_hours"] >= max(b["vis_q"], 3) or o["dense_hours"] >= 2:
+            out.append(("fog", min(1.0, (o["vis_hours"] + 2 * o["dense_hours"]) / 12),
+                        f"{o['vis_hours']:.0f} morning hours under 1 km visibility (lowest {o['vis_min']:.0f} m) vs usual {b['vis_med']:.0f}"))
     return out
 
 def merge_spells(rows):

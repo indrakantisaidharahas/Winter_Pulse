@@ -20,5 +20,9 @@ for loc, d in hist.groupby("location"):
             "wind_q": float(w["wind_max"].quantile(0.975)), "wind_med": float(w["wind_max"].median()),
             "rain_q": float(w["rain"].quantile(0.95)),
             "fog_q": float(w["fog_hours"].quantile(0.95)), "fog_med": float(w["fog_hours"].median())}
+        vh = w["vis_hours"].dropna()
+        if len(vh) >= 30:
+            out[loc][str(day)]["vis_q"] = float(vh.quantile(0.95))
+            out[loc][str(day)]["vis_med"] = float(vh.median())
 json.dump(out, open("baselines.json", "w"), separators=(",", ":"))
 print("locations:", len(out), "| days per location:", len(next(iter(out.values()))))

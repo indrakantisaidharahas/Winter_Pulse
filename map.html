@@ -8,10 +8,10 @@ body{margin:0;font-family:system-ui,sans-serif}#map{height:100vh}
 @media(max-width:600px){#panel{width:auto;left:10px;max-height:40vh}}
 </style></head><body><div id="map"></div>
 <div id="panel"><h1>WinterPulse</h1><div class="sm" id="meta">Loading…</div>
-<label><input type="checkbox" id="fog" checked> Show fog likelihood</label><br>
+<label><input type="checkbox" id="fog" checked> Show fog</label><br>
 <label><input type="checkbox" id="cells"> Show all quad-tree cells</label>
 <div id="list"></div>
-<div class="sm" style="margin-top:8px">Unusual = compared with this place’s own 5-year normal for the date. Fog is a proxy from humidity, dew point and wind, not a visibility measurement. Weather data by Open-Meteo.com (CC BY 4.0).</div></div>
+<div class="sm" style="margin-top:8px">Unusual = compared with this place’s own 5-year normal for the date. Fog comes from forecast visibility in the early morning. Weather data by Open-Meteo.com (CC BY 4.0).</div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 const map=L.map("map").setView([22.5,79],5);
@@ -20,7 +20,7 @@ const layer=L.layerGroup().addTo(map);let data=null;
 const colour=s=>s>=0.75?"#b71c1c":s>=0.5?"#ef6c00":s>0?"#f9a825":"#90a4ae";
 function draw(){
  layer.clearLayers();const fog=document.getElementById("fog").checked;
- const ev=data.events.filter(e=>fog||e.type!=="fog likelihood");
+ const ev=data.events.filter(e=>fog||e.type!=="fog");
  ev.filter(e=>e.scope==="region").forEach(e=>{const b=e.bounds;
   L.rectangle([[b[0],b[1]],[b[2],b[3]]],{color:colour(e.severity),weight:2,dashArray:"6 4",fillOpacity:.08}).addTo(layer)
    .bindPopup("<b>"+e.title+"</b><br>"+e.start+(e.end!==e.start?" to "+e.end:"")+"<br><span class='sm'>"+e.why+"</span>")});
