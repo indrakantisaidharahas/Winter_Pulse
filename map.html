@@ -32,6 +32,13 @@ function draw(){
   m.bindPopup("<b>"+n+"</b>"+(mine.length?mine.map(e=>"<br>"+e.type+(e.scope==="region"?" (regional)":"")+" "+e.start+(e.end!==e.start?" to "+e.end:"")+"<br><span class='sm'>"+e.why+"</span>").join(""):"<br>Nothing unusual in the next 5 days"));});
  document.getElementById("list").innerHTML=ev.map(e=>"<div class='ev'><b>"+e.title+"</b> · "+e.type+(e.scope==="region"?" · regional":"")+"<br>"+e.start+(e.end!==e.start?" to "+e.end:"")+"<br><span class='sm'>"+e.why+"</span></div>").join("")||"<div class='ev'>Nothing unusual in the next 5 days.</div>";
 }
+map.on("click",e=>{
+ if(!data)return;const la=e.latlng.lat,lo=e.latlng.lng;
+ const hit=data.events.filter(v=>v.scope==="region"&&la>=v.bounds[0]&&la<v.bounds[2]&&lo>=v.bounds[1]&&lo<v.bounds[3]);
+ const txt=hit.length?hit.map(v=>"<b>"+v.title+"</b><br>"+v.start+(v.end!==v.start?" to "+v.end:"")+"<br><span class='sm'>"+v.why+"</span>").join("<hr>")
+  +"<br><span class='sm'><i>Inferred from neighbouring places, not measured here. The forecast for this exact spot may differ.</i></span>"
+  :"No regional event covers this spot.<br><span class='sm'>Single-place events nearby may still apply.</span>";
+ L.popup().setLatLng(e.latlng).setContent(txt).openOn(map);});
 fetch("data").then(r=>r.json()).then(d=>{data=d;document.getElementById("meta").textContent=d.generated?"Updated "+d.generated.replace("T"," ")+" IST · next 5 days":"No data yet";draw();
  document.getElementById("fog").onchange=draw;document.getElementById("cells").onchange=draw;})
  .catch(()=>document.getElementById("meta").textContent="Could not load data");
