@@ -10,6 +10,8 @@ body{margin:0;font-family:system-ui,sans-serif}#map{height:100vh}
 <div id="panel"><h1>WinterPulse</h1><div class="sm" id="meta">Loading…</div>
 <label><input type="checkbox" id="fog" checked> Show fog</label><br>
 <label><input type="checkbox" id="cells"> Show all quad-tree cells</label>
+<div style="margin:8px 0;padding:8px;background:#eef3f8;border-radius:6px"><b>Plan a trip: when is it clear?</b><br>
+<select id="from"></select> to <select id="to"></select> <button id="go">Check route</button><div id="trip" class="sm" style="margin-top:6px"></div></div>
 <div id="list"></div>
 <div class="sm" style="margin-top:8px">Unusual = compared with this place’s own 5-year normal for the date. Fog comes from forecast visibility in the early morning. Weather data by Open-Meteo.com (CC BY 4.0).</div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -39,7 +41,42 @@ map.on("click",e=>{
   +"<br><span class='sm'><i>Inferred from neighbouring places, not measured here. The forecast for this exact spot may differ.</i></span>"
   :"No regional event covers this spot.<br><span class='sm'>Single-place events nearby may still apply.</span>";
  L.popup().setLatLng(e.latlng).setContent(txt).openOn(map);});
-fetch("data").then(r=>r.json()).then(d=>{data=d;document.getElementById("meta").textContent=d.generated?"Updated "+d.generated.replace("T"," ")+" IST · next 5 days":"No data yet";draw();
+const hav=(a,b)=>{const r=x=>x*Math.PI/180,dl=r(b[0]-a[0]),dn=r(b[1]-a[1]),h=Math.sin(dl/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(h))};
+const nearest=p=>{let best="",bd=1e9;for(const [n,v] of Object.entries(data.places)){const d=hav(p,[v.lat,v.lon]);if(d<bd){bd=d;best=n}}return best};
+const routeLayer=L.layerGroup().addTo(map);
+async function planTrip(){
+ const a=document.getElementById("from").value,b=document.getElementById("to").value,out=document.getElementById("trip");
+ if(a===b){out.textContent="Choose two different places.";return}
+ const A=[data.places[a].lat,data.places[a].lon],B=[data.places[b].lat,data.places[b].lon];
+ const km=hav(A,B),n=Math.min(12,Math.max(2,Math.ceil(km/60)+1));
+ const pts=[...Array(n).keys()].map(i=>[A[0]+(B[0]-A[0])*i/(n-1),A[1]+(B[1]-A[1])*i/(n-1)]);
+ routeLayer.clearLayers();L.polyline(pts,{color:"#1565c0",weight:3,dashArray:"4 6"}).addTo(routeLayer);
+ out.textContent="Checking "+Math.round(km)+" km along "+n+" points…";
+ try{
+  const url="https://api.open-meteo.com/v1/forecast?latitude="+pts.map(p=>p[0].toFixed(3)).join(",")+"&longitude="+pts.map(p=>p[1].toFixed(3)).join(",")+"&hourly=visibility&forecast_days=3&timezone=Asia%2FKolkata";
+  let r=await (await fetch(url)).json();r=Array.isArray(r)?r:[r];
+  const t=r[0].hourly.time,html=[];
+  for(let d=0;d<3;d++){
+   let cells="",good=[],worst={v:1e9,h:0,i:0};
+   for(let h=0;h<24;h++){
+    const idx=d*24+h;let m=1e9,wi=0;
+    r.forEach((x,i)=>{const v=x.hourly.visibility[idx];if(v!=null&&v<m){m=v;wi=i}});
+    const c=m===1e9?"#bbb":m<200?"#b71c1c":m<1000?"#ef6c00":"#2e7d32";
+    cells+="<span title='"+String(h).padStart(2,"0")+":00, lowest "+(m===1e9?"n/a":Math.round(m)+" m")+"' style='display:inline-block;width:10px;height:14px;background:"+c+";margin-right:1px'></span>";
+    if(h>=6&&h<=20&&m>=1000)good.push(h);
+    if(m<worst.v)worst={v:m,h:h,i:wi};
+   }
+   const runs=[];let s0=null;
+   for(let h=6;h<=21;h++){const ok=good.includes(h);if(ok&&s0===null)s0=h;if(!ok&&s0!==null){runs.push([s0,h]);s0=null}}
+   runs.sort((p,q)=>(q[1]-q[0])-(p[1]-p[0]));
+   const win=runs.length?"Clear (above 1 km everywhere): "+runs.slice(0,2).map(x=>String(x[0]).padStart(2,"0")+":00 to "+String(x[1]).padStart(2,"0")+":00").join(", "):"No daytime hour (06 to 20) is clear along the whole route";
+   html.push("<div style='margin-top:6px'><b>"+t[d*24].slice(0,10)+"</b><br>"+cells+"<br><span class='sm'>"+win+"<br>Lowest: "+(worst.v===1e9?"n/a":Math.round(worst.v)+" m at "+String(worst.h).padStart(2,"0")+":00 near "+nearest(pts[worst.i]))+"</span></div>");
+  }
+  out.innerHTML=html.join("")+"<div class='sm' style='margin-top:6px'>Hours 00 to 23, green above 1 km, orange 200 m to 1 km, red under 200 m. Straight line, not the road. Forecast visibility from a ~25 km model, so use as a guide only.</div>";
+ }catch(e){out.textContent="Could not load the forecast. Try again."}
+}
+document.getElementById("go").onclick=planTrip;
+fetch("data").then(r=>r.json()).then(d=>{data=d;{const o=Object.keys(d.places).sort().map(n=>"<option>"+n+"</option>").join("");const f=document.getElementById("from"),g=document.getElementById("to");f.innerHTML=o;g.innerHTML=o;if(d.places.Delhi)f.value="Delhi";if(d.places.Lucknow)g.value="Lucknow"}document.getElementById("meta").textContent=d.generated?"Updated "+d.generated.replace("T"," ")+" IST · next 5 days":"No data yet";draw();
  document.getElementById("fog").onchange=draw;document.getElementById("cells").onchange=draw;})
  .catch(()=>document.getElementById("meta").textContent="Could not load data");
 </script></body></html>
