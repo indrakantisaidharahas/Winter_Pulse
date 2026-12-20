@@ -1,0 +1,612 @@
+location,type
+Agra,heavy rain
+Agra,heavy rain
+Ahmedabad,cold drop
+Ahmedabad,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,strong wind
+Bengaluru,heavy rain
+Bengaluru,fog
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,cold drop
+Bengaluru,strong wind
+Bhopal,heavy rain
+Bhopal,heavy rain
+Bhopal,heavy rain
+Bhubaneswar,cold drop
+Bhubaneswar,unusual warmth
+Bhubaneswar,unusual warmth
+Bhubaneswar,unusual warmth
+Chandigarh,unusual warmth
+Chandigarh,heavy rain
+Chandigarh,heavy rain
+Chandigarh,strong wind
+Chandigarh,strong wind
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Chennai,heavy rain
+Chennai,heavy rain
+Chennai,cold drop
+Chennai,strong wind
+Chennai,heavy rain
+Chennai,strong wind
+Chennai,heavy rain
+Chennai,strong wind
+Chennai,strong wind
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Chennai,cold drop
+Darjeeling,cold drop
+Darjeeling,cold drop
+Dehradun,cold drop
+Dehradun,heavy rain
+Delhi,cold drop
+Delhi,heavy rain
+Delhi,heavy rain
+Delhi,strong wind
+Gangtok,heavy rain
+Gangtok,heavy rain
+Gangtok,heavy rain
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,heavy rain
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,cold drop
+Hyderabad,cold drop
+Indore,cold drop
+Indore,cold drop
+Indore,cold drop
+Jaipur,cold drop
+Jaipur,cold drop
+Jammu,cold drop
+Jammu,heavy rain
+Jammu,heavy rain
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,cold drop
+Jodhpur,heavy rain
+Jodhpur,strong wind
+Kanpur,strong wind
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Leh,fog
+Leh,fog
+Leh,fog
+Leh,fog
+Leh,heavy rain
+Leh,heavy rain
+Leh,fog
+Leh,fog
+Leh,fog
+Leh,heavy rain
+Leh,fog
+Leh,fog
+Leh,fog
+Lucknow,cold drop
+Lucknow,cold drop
+Lucknow,strong wind
+Lucknow,strong wind
+Ludhiana,heavy rain
+Ludhiana,heavy rain
+Manali,heavy rain
+Manali,heavy rain
+Manali,heavy rain
+Manali,fog
+Manali,fog
+Manali,heavy rain
+Manali,fog
+Manali,fog
+Manali,heavy rain
+Manali,fog
+Manali,fog
+Manali,fog
+Manali,fog
+Manali,fog
+Manali,fog
+Manali,heavy rain
+Manali,fog
+Manali,fog
+Mumbai,cold drop
+Mumbai,cold drop
+Mumbai,strong wind
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Ooty,cold drop
+Ooty,cold drop
+Ooty,cold drop
+Ooty,cold drop
+Ooty,cold drop
+Ooty,heavy rain
+Ooty,heavy rain
+Ooty,cold drop
+Ooty,heavy rain
+Ooty,fog
+Ooty,heavy rain
+Ooty,fog
+Ooty,heavy rain
+Ooty,fog
+Ooty,heavy rain
+Patna,strong wind
+Patna,strong wind
+Pune,cold drop
+Raipur,cold drop
+Raipur,cold drop
+Raipur,cold drop
+Raipur,cold drop
+Ranchi,unusual warmth
+Ranchi,unusual warmth
+Ranchi,unusual warmth
+Ranchi,strong wind
+Shillong,cold drop
+Shimla,cold drop
+Shimla,fog
+Shimla,fog
+Shimla,heavy rain
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,fog
+Srinagar,heavy rain
+Srinagar,fog
+Srinagar,heavy rain
+Srinagar,fog
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,fog
+Srinagar,cold drop
+Srinagar,fog
+Srinagar,fog
+Srinagar,fog
+Srinagar,heavy rain
+Srinagar,fog
+Srinagar,fog
+Srinagar,fog
+Srinagar,fog
+Srinagar,fog
+Srinagar,heavy rain
+Srinagar,fog
+Udaipur,unusual warmth
+Udaipur,unusual warmth
+Udaipur,unusual warmth
+Udaipur,heavy rain
+Vadodara,cold drop
+Varanasi,strong wind
+Varanasi,strong wind
+Visakhapatnam,cold drop
+Visakhapatnam,cold drop
+Visakhapatnam,cold drop
+Visakhapatnam,strong wind
+Visakhapatnam,cold drop
+Visakhapatnam,strong wind
+Visakhapatnam,strong wind
+Visakhapatnam,heavy rain
+Visakhapatnam,cold drop
+Visakhapatnam,cold drop
+Visakhapatnam,cold drop
+Visakhapatnam,cold drop
+Visakhapatnam,cold drop
+Visakhapatnam,cold drop
+Agra,heavy rain
+Agra,heavy rain
+Ahmedabad,heavy rain
+Amritsar,heavy rain
+Amritsar,heavy rain
+Amritsar,heavy rain
+Bengaluru,strong wind
+Bengaluru,strong wind
+Bengaluru,strong wind
+Bhopal,heavy rain
+Bhopal,heavy rain
+Bhubaneswar,strong wind
+Bhubaneswar,heavy rain
+Bhubaneswar,heavy rain
+Chandigarh,cold drop
+Chandigarh,strong wind
+Chandigarh,heavy rain
+Chennai,strong wind
+Chennai,heavy rain
+Chennai,heavy rain
+Chennai,heavy rain
+Darjeeling,cold drop
+Darjeeling,cold drop
+Darjeeling,cold drop
+Dehradun,heavy rain
+Dehradun,heavy rain
+Dehradun,heavy rain
+Delhi,heavy rain
+Delhi,strong wind
+Gangtok,cold drop
+Gangtok,cold drop
+Gangtok,heavy rain
+Indore,strong wind
+Indore,heavy rain
+Indore,heavy rain
+Jaipur,strong wind
+Jammu,heavy rain
+Jammu,cold drop
+Jodhpur,heavy rain
+Jodhpur,strong wind
+Jodhpur,heavy rain
+Kanpur,heavy rain
+Kanpur,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kolkata,heavy rain
+Kolkata,strong wind
+Kolkata,heavy rain
+Kolkata,heavy rain
+Kolkata,heavy rain
+Leh,fog
+Leh,fog
+Leh,fog
+Leh,fog
+Lucknow,heavy rain
+Ludhiana,unusual warmth
+Ludhiana,heavy rain
+Ludhiana,heavy rain
+Ludhiana,cold drop
+Manali,heavy rain
+Manali,heavy rain
+Manali,heavy rain
+Manali,fog
+Manali,heavy rain
+Manali,fog
+Manali,fog
+Manali,fog
+Manali,heavy rain
+Manali,fog
+Manali,heavy rain
+Nagpur,heavy rain
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,cold drop
+Nagpur,strong wind
+Ooty,fog
+Ooty,fog
+Ooty,heavy rain
+Ooty,heavy rain
+Ooty,heavy rain
+Ooty,fog
+Ooty,heavy rain
+Ooty,heavy rain
+Patna,cold drop
+Pune,heavy rain
+Raipur,heavy rain
+Raipur,heavy rain
+Raipur,heavy rain
+Raipur,heavy rain
+Ranchi,heavy rain
+Ranchi,heavy rain
+Ranchi,fog
+Ranchi,heavy rain
+Shillong,heavy rain
+Shillong,fog
+Shillong,fog
+Shillong,heavy rain
+Shillong,fog
+Shillong,cold drop
+Shimla,heavy rain
+Srinagar,heavy rain
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,heavy rain
+Srinagar,heavy rain
+Srinagar,fog
+Srinagar,fog
+Srinagar,cold drop
+Srinagar,cold drop
+Surat,heavy rain
+Udaipur,heavy rain
+Udaipur,heavy rain
+Vadodara,heavy rain
+Vadodara,heavy rain
+Varanasi,heavy rain
+Varanasi,heavy rain
+Varanasi,heavy rain
+Varanasi,cold drop
+Varanasi,cold drop
+Varanasi,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,strong wind
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Agra,heavy rain
+Amritsar,heavy rain
+Amritsar,unusual warmth
+Amritsar,unusual warmth
+Amritsar,unusual warmth
+Amritsar,unusual warmth
+Amritsar,heavy rain
+Bengaluru,heavy rain
+Bengaluru,heavy rain
+Bhubaneswar,heavy rain
+Bhubaneswar,heavy rain
+Bhubaneswar,unusual warmth
+Bhubaneswar,unusual warmth
+Bhubaneswar,unusual warmth
+Chandigarh,heavy rain
+Chandigarh,unusual warmth
+Chandigarh,unusual warmth
+Chandigarh,unusual warmth
+Chandigarh,unusual warmth
+Chennai,strong wind
+Chennai,heavy rain
+Chennai,heavy rain
+Chennai,heavy rain
+Chennai,heavy rain
+Chennai,heavy rain
+Dehradun,cold drop
+Dehradun,cold drop
+Dehradun,heavy rain
+Dehradun,unusual warmth
+Dehradun,unusual warmth
+Dehradun,unusual warmth
+Dehradun,unusual warmth
+Dehradun,unusual warmth
+Delhi,heavy rain
+Delhi,unusual warmth
+Delhi,unusual warmth
+Delhi,unusual warmth
+Gangtok,heavy rain
+Gangtok,heavy rain
+Gangtok,heavy rain
+Gangtok,heavy rain
+Gangtok,heavy rain
+Guwahati,heavy rain
+Hyderabad,heavy rain
+Indore,cold drop
+Indore,cold drop
+Indore,unusual warmth
+Indore,unusual warmth
+Jaipur,heavy rain
+Jammu,cold drop
+Jammu,unusual warmth
+Jammu,unusual warmth
+Jammu,heavy rain
+Jodhpur,unusual warmth
+Kanpur,unusual warmth
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,heavy rain
+Kochi,unusual warmth
+Kolkata,heavy rain
+Leh,fog
+Leh,fog
+Leh,heavy rain
+Leh,fog
+Leh,fog
+Leh,cold drop
+Leh,cold drop
+Leh,cold drop
+Leh,cold drop
+Leh,cold drop
+Leh,cold drop
+Leh,fog
+Leh,fog
+Leh,fog
+Leh,unusual warmth
+Leh,heavy rain
+Leh,fog
+Leh,fog
+Leh,cold drop
+Leh,fog
+Lucknow,unusual warmth
+Ludhiana,heavy rain
+Ludhiana,heavy rain
+Ludhiana,fog
+Manali,heavy rain
+Manali,heavy rain
+Manali,heavy rain
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,heavy rain
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,heavy rain
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,fog
+Manali,cold drop
+Manali,cold drop
+Manali,unusual warmth
+Manali,unusual warmth
+Manali,unusual warmth
+Manali,unusual warmth
+Manali,cold drop
+Manali,fog
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,fog
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,cold drop
+Manali,unusual warmth
+Manali,cold drop
+Manali,unusual warmth
+Manali,cold drop
+Manali,unusual warmth
+Manali,cold drop
+Manali,fog
+Manali,cold drop
+Manali,cold drop
+Manali,fog
+Manali,cold drop
+Manali,cold drop
+Manali,fog
+Nagpur,unusual warmth
+Nagpur,unusual warmth
+Nagpur,unusual warmth
+Nagpur,unusual warmth
+Ooty,fog
+Ooty,fog
+Ooty,heavy rain
+Ooty,fog
+Ooty,fog
+Ooty,heavy rain
+Ooty,heavy rain
+Ooty,fog
+Ooty,fog
+Ooty,fog
+Ooty,heavy rain
+Pune,cold drop
+Pune,unusual warmth
+Pune,unusual warmth
+Pune,unusual warmth
+Pune,unusual warmth
+Raipur,unusual warmth
+Raipur,unusual warmth
+Raipur,unusual warmth
+Raipur,unusual warmth
+Raipur,unusual warmth
+Ranchi,unusual warmth
+Shillong,unusual warmth
+Shillong,unusual warmth
+Shillong,unusual warmth
+Shillong,unusual warmth
+Shillong,strong wind
+Shimla,fog
+Shimla,heavy rain
+Shimla,heavy rain
+Shimla,unusual warmth
+Shimla,unusual warmth
+Shimla,unusual warmth
+Shimla,heavy rain
+Shimla,unusual warmth
+Srinagar,heavy rain
+Srinagar,heavy rain
+Srinagar,heavy rain
+Srinagar,heavy rain
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,fog
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,cold drop
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,unusual warmth
+Srinagar,cold drop
+Srinagar,heavy rain
+Srinagar,heavy rain
+Srinagar,cold drop
+Surat,cold drop
+Surat,cold drop
+Surat,unusual warmth
+Udaipur,unusual warmth
+Vadodara,cold drop
+Varanasi,unusual warmth
+Varanasi,unusual warmth
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,heavy rain
+Visakhapatnam,cold drop
+Visakhapatnam,unusual warmth
+Visakhapatnam,unusual warmth
+Visakhapatnam,unusual warmth

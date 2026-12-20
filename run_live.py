@@ -31,8 +31,12 @@ def fetch_forecast(locations, batch=10):
         time.sleep(1)
     return out
 
+def _rates():
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "rates.json")
+    return json.load(open(path)) if os.path.exists(path) else None
+
 def all_events(rows, points):
-    regions, left = regional_events(rows, build_tree(points))
+    regions, left = regional_events(rows, build_tree(points), rates=_rates())
     local = merge_spells(left)
     for e in local:
         e.update({"scope": "place", "places": [e["location"]], "title": e["location"]})
@@ -64,4 +68,4 @@ if __name__ == "__main__":
     json.dump(result, open("output/latest.json", "w"), ensure_ascii=False, indent=1)
     print(len(result["events"]), "events,", len(result["cells"]), "map cells")
     for e in result["events"][:10]:
-        print(f'{e["severity"]:.2f}  {e["title"][:42]:42s} {e["type"]:15s} {e["start"]}..{e["end"]}  {e["why"]}')
+        print(f'{e["severity"]:.2f}  {e["location"]:14s} {e["type"]:15s} {e["start"]}..{e["end"]}  {e["why"]}')

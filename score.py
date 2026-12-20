@@ -42,10 +42,7 @@ def score(w, obs):
     q = w["rain"].quantile(0.95)
     if obs["rain"] >= max(q, 10):
         flags.append(("heavy rain", min(1.0, obs["rain"] / 60), f"{obs['rain']:.0f} mm vs 95th percentile {q:.0f} mm"))
-    vh = w["vis_hours"].dropna()
-    if len(vh) >= 30 and pd.notna(obs.get("vis_hours")):
-        q = vh.quantile(0.95)
-        if obs["vis_hours"] >= max(q, 3) or obs["dense_hours"] >= 2:
-            sev = min(1.0, (obs["vis_hours"] + 2 * obs["dense_hours"]) / 12)
-            flags.append(("fog", sev, f"{obs['vis_hours']:.0f} morning hours under 1 km visibility (lowest {obs['vis_min']:.0f} m) vs usual {vh.median():.0f}"))
+    if pd.notna(obs.get("vis_hours")) and (obs["vis_hours"] >= 3 or obs["dense_hours"] >= 2):
+        sev = min(1.0, (obs["vis_hours"] + 2 * obs["dense_hours"]) / 12)
+        flags.append(("fog", sev, f"{obs['vis_hours']:.0f} morning hours under 1 km visibility (lowest {obs['vis_min']:.0f} m)"))
     return flags
